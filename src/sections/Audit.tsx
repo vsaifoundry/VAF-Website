@@ -4,6 +4,7 @@ import { SecFoot } from "@/components/SecFoot";
 import { makeSubmitHandler, field } from "@/lib/forms";
 import { INSTAGRAM } from "@/lib/config";
 import { useLang } from "@/lib/i18n";
+import { EnquiryEmailLink } from "@/components/EnquiryEmailLink";
 
 const Opt = ({ items }: { items: string[] }) => (
   <>{items.map((o) => <option key={o}>{o}</option>)}</>
@@ -172,6 +173,7 @@ export function Audit() {
               </button>
               <span className="form-note">{noteD}</span>
             </form>
+            <EnquiryEmailLink subject="VAF AI Audit enquiry" />
           </div>
         </div>
 

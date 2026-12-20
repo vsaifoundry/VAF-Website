@@ -4,6 +4,7 @@ import { ScrollLink, ArrowIcon, InstagramIcon, SpinBadge } from "@/components/ui
 import { makeSubmitHandler, field } from "@/lib/forms";
 import { INSTAGRAM } from "@/lib/config";
 import { useLang } from "@/lib/i18n";
+import { EnquiryEmailLink } from "@/components/EnquiryEmailLink";
 import type { Dict } from "@/data/translations";
 
 const LINK_IDS = [
@@ -81,6 +82,7 @@ export function Footer() {
               </button>
               <span className="form-note">{note}</span>
             </form>
+            <EnquiryEmailLink subject="VAF service enquiry" />
           </div>
 
           <div className="card foot-offer reveal">
