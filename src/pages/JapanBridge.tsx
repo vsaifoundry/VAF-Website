@@ -5,6 +5,7 @@ import { ArrowIcon } from "@/components/ui";
 import { postSupabase } from "@/lib/supabase";
 import { field } from "@/lib/forms";
 import { useLang } from "@/lib/i18n";
+import { EnquiryEmailLink } from "@/components/EnquiryEmailLink";
 import { JAPAN_BRIDGE } from "@/data/translations";
 
 function ThemeToggle() {
@@ -145,6 +146,7 @@ const JapanBridge = () => {
             </button>
             <span className="form-note">{note}</span>
           </form>
+          <EnquiryEmailLink subject="VAF Malaysia–Japan enquiry" />
         </div>
 
         <Link to="/" className="jb-back">← {jb.back}</Link>
